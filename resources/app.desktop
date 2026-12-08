@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Cosmic Ext Ping
+Comment=Ping latency applet for the COSMIC desktop
+Type=Application
+Icon=io.github.apnea.cosmic-ext-ping
+Exec=cosmic-ext-ping %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto
+MimeType=
