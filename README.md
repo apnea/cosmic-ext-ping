@@ -6,7 +6,7 @@ It shows the ICMP round-trip time to a host (default: `google.com`) as a
 monospace readout, so a large download on your home network is visible as
 creeping ping times.
 
-![applet in panel](resources/icon.svg)
+![applet in the panel, next to Minimon](docs/panel.png)
 
 ## What it shows
 
